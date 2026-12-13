@@ -346,10 +346,9 @@ object Payroll {
 
 ---
 
-## Источники
+## СПИСОК ИСПОЛЬЗОВАННЫХ ИСТОЧНИКОВ
 
 1. [Руководство по оформлению Markdown-файлов (gist)](https://gist.github.com/Jekins/2bf2d0638163f1294637)
 2. [Basic Syntax — Markdown Guide](https://www.markdownguide.org/basic-syntax/)
 3. [Рисуем диаграммы Mermaid.js в README-файлах GitHub (Habr)](https://habr.com/ru/articles/652867/)
-
-Изображения: [Wikimedia Commons](https://commons.wikimedia.org).
+4. [Изображения: Wikimedia Commons](https://commons.wikimedia.org).
